@@ -2,6 +2,7 @@ I2PDP/
 .venv/
 I2DL/exercises/datasets/
 I2DL/exercises/output/
+**/logs/
 models/
 __pycache__/
 FAIDS/exercises/*/*
